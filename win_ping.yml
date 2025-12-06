@@ -1,0 +1,8 @@
+---
+- name: Test connection to Windows host
+  hosts: all
+  gather_facts: no
+
+  tasks:
+    - name: Win Ping
+      win_ping:
